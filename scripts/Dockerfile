@@ -10,7 +10,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     --mount=type=cache,target=/root/.cache/go-build \
     go build -ldflags="-s -w" -o memos ./bin/memos/main.go
 
-# （monolithic）最终运行阶段
+# （monolithic）最终运行阶段  基地镜像
 FROM alpine:latest AS monolithic
 WORKDIR /usr/local/memos
 
