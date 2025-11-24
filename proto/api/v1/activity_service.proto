@@ -10,7 +10,7 @@ import "google/protobuf/timestamp.proto";
 option go_package = "gen/api/v1";
 
 service ActivityService {
-  // GetActivity returns the activity with the given id.
+  // GetActivity 返回给定id的Activity。
   rpc GetActivity(GetActivityRequest) returns (Activity) {
     option (google.api.http) = {get: "/api/v1/{name=activities/*}"};
     option (google.api.method_signature) = "name";
